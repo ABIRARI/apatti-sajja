@@ -1,0 +1,63 @@
+{
+  "settings": {
+    "app_name": "आपत्ती सज्ज महाराष्ट्र",
+    "tagline": "योग्य माहिती. योग्य कृती. सुरक्षित जीवन.",
+    "logo_primary": "",
+    "logo_secondary": "",
+    "color_primary": "#12335b",
+    "color_accent": "#c2410c",
+    "color_background": "#f7f5f0",
+    "contacts": [
+      { "label": "आपत्कालीन मदत", "number": "112" },
+      { "label": "अग्निशमन दल", "number": "101" },
+      { "label": "रुग्णवाहिका", "number": "108" },
+      { "label": "जिल्हा नियंत्रण कक्ष", "number": "1077" }
+    ],
+    "autoplay_next": true,
+    "home_circle_size": "large",
+    "home_show_tagline": true,
+    "home_show_contacts": true
+  },
+  "categories": [
+    ["fire", "आग", "Fire", "#c62828"],
+    ["flood", "पूर", "Flood", "#1565c0"],
+    ["earthquake", "भूकंप", "Earthquake", "#795548"],
+    ["lightning", "वीज पडणे", "Lightning Strike", "#4527a0"],
+    ["cyclone", "वादळ व चक्रीवादळ", "Storm and Cyclone", "#00695c"],
+    ["heatwave", "उष्णतेची लाट", "Heat Wave", "#e65100"],
+    ["landslide", "दरड कोसळणे", "Landslide", "#8d5524"],
+    ["drought", "दुष्काळ", "Drought", "#a66a00"],
+    ["gas-leak", "गॅस गळती", "Gas Leak", "#6a1b9a"],
+    ["electrical", "विद्युत अपघात", "Electrical Accident", "#b7791f"],
+    ["road-accident", "रस्ते अपघात", "Road Accident", "#37474f"],
+    ["first-aid", "प्रथमोपचार", "First Aid", "#2e7d32"],
+    ["stampede", "चेंगराचेंगरी", "Stampede", "#ad1457"],
+    ["industrial", "औद्योगिक आपत्ती", "Industrial Disaster", "#455a64"],
+    ["drowning", "पाण्यात बुडणे", "Drowning", "#0277bd"],
+    ["forest-fire", "वनवा", "Forest Fire", "#bf360c"],
+    ["biological", "जैविक आपत्ती", "Biological Disaster", "#558b2f"],
+    ["preparedness", "आपत्कालीन तयारी", "Emergency Preparedness", "#00838f"]
+  ],
+  "fireVideos": [
+    ["आग लागल्यास काय करावे?", "What to do in case of fire"],
+    ["धुरापासून स्वतःचा बचाव कसा करावा?", "How to protect yourself from smoke"],
+    ["अग्निशामक यंत्र कसे वापरावे?", "How to use a fire extinguisher"],
+    ["अंगावरील कपड्यांना आग लागल्यास काय करावे?", "What to do if your clothes catch fire"],
+    ["आगीमध्ये अडकल्यास काय करावे?", "What to do if trapped in a fire"],
+    ["स्वयंपाकघरात आग लागल्यास काय करावे?", "Kitchen fire"],
+    ["गॅस गळती झाल्यास काय करावे?", "What to do in a gas leak"],
+    ["विजेमुळे आग लागल्यास काय करावे?", "Electrical fire"],
+    ["तेलाला आग लागल्यास काय करावे?", "Oil fire"],
+    ["इमारतीला आग लागल्यास बाहेर कसे पडावे?", "Evacuating a building on fire"],
+    ["भाजलेल्या व्यक्तीला प्रथमोपचार कसे द्यावेत?", "First aid for burns"],
+    ["अग्निशामक यंत्रांचे प्रकार", "Types of fire extinguishers"],
+    ["अग्निशमन दलाला मदतीसाठी कसे बोलवावे?", "How to call the fire brigade"],
+    ["शाळेत आग लागल्यास काय करावे?", "Fire at school"],
+    ["वाहनाला आग लागल्यास काय करावे?", "Vehicle fire"],
+    ["शेतात आग लागल्यास काय करावे?", "Farm fire"],
+    ["जंगलात आग लागल्यास काय करावे?", "Forest fire"],
+    ["घरात आग लागू नये म्हणून काय काळजी घ्यावी?", "Preventing fire at home"],
+    ["अग्निशमन दलाला आपण कशी मदत करू शकतो?", "How we can help the fire brigade"],
+    ["आगीपासून बचावासाठी सराव कसा करावा?", "Fire drills"]
+  ]
+}
